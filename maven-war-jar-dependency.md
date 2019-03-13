@@ -1,3 +1,4 @@
+```
 maven war jar dependency
 
 /god.test190313/pom.xml
@@ -31,3 +32,4 @@ target/test190313-1.0.0-classes.jar
 
 mvn clean install
 target/test190313-a-1.0.0.war
+```
