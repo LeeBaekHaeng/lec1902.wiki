@@ -1,4 +1,6 @@
-# maven war jar dependency
+## maven war jar dependency
+
+### 1. god.test190313
 
 /god.test190313/pom.xml
 ```
@@ -24,6 +26,8 @@ mvn clean install
 target/test190313-1.0.0.war
 
 target/test190313-1.0.0-classes.jar
+
+### 2. god.test190313-a
 
 /god.test190313-a/pom.xml
 ```
