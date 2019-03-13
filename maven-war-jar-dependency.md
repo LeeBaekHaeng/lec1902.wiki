@@ -20,7 +20,9 @@
 ```
 
 mvn clean install
+
 target/test190313-1.0.0.war
+
 target/test190313-1.0.0-classes.jar
 
 /god.test190313-a/pom.xml
@@ -34,4 +36,5 @@ target/test190313-1.0.0-classes.jar
 ```
 
 mvn clean install
+
 target/test190313-a-1.0.0.war
